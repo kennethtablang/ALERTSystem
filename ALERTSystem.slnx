@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="alertsystem.client/alertsystem.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="ALERTSystem.Server/ALERTSystem.Server.csproj" />
+</Solution>
